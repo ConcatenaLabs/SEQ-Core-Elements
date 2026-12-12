@@ -1,3 +1,7 @@
+**Archived.** The Sequentia node is developed at https://github.com/ConcatenaLabs/Sequentia. This repository is an earlier codebase, kept for reference.
+
+---
+
 # Sequentia Project blockchain platform
 Sequentia is a Bitcoin sidechain dedicated to asset tokenization and decentralized exchanges.
 
